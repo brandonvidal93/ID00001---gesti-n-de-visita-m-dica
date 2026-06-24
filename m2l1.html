@@ -1,0 +1,112 @@
+<div class="container-fluid concepto-farmacologia">
+  <div class="row">
+    <div class="col-xs-12 cajon-texto">
+      <h2 class="texto-titulo animated fadeIn">
+        ¿Qué vamos a aprender?
+      </h2>
+    </div>
+  </div>
+  <div class="row contenido-1 animated fadeIn">
+    <div class="embed-responsive embed-responsive-16by9 animated fadeIn cajon-video">
+      <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/DQGXpnuMrbc?rel=0&amp;showinfo=0" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
+  <div class="row contenido-2 animated fadeIn">
+    <div class="col-xs-12 col-md-12 col-lg-12 cajon-texto-1">
+      <h2 class="texto-titulo">
+        Conceptos de farmacología
+      </h2>
+    </div>
+  </div>
+  <div class="row linea-separacion animated fadeIn">
+    <div class="col-xs-4 linea-separacion-1"></div>
+    <div class="col-xs-8 linea-separacion-2"></div>
+  </div>
+  <div class="row animated fadeIn">
+    <div class="col-xs-12 col-md-12 col-lg-6 contenido-3">
+      <div class="row subContenido-1">
+        <div class="col-xs-12 col-md-5 col-lg-4 cajon-imagen">
+          <img class="img-responsive imagenInfo" src="img/M2-concepto-farmacologia/infografia-1.png" alt="infografia 1">
+        </div>
+        <div class="col-xs-12 col-md-7 col-lg-7 cajon-texto-1">
+          <h4 class="texto-contenido-1">
+            “La farmacología es la ciencia que estudia como interactúa el fármaco con el organismo, qué hace, cuáles son sus acciones y cuáles son sus propiedades”.
+          </h4>
+        </div>
+      </div>
+      <div class="row subContenido-2">
+        <div class="col-xs-12 col-md-5 col-lg-4 cajon-imagen">
+          <img class="img-responsive imagenInfo" src="img/M2-concepto-farmacologia/infografia-2.png" alt="infografia 2">
+        </div>
+        <div class="col-xs-12 col-md-7 col-lg-7 cajon-texto-1">
+          <h4 class="texto-contenido-1">
+            Para entender que es la farmacología y como actúa un medicamento cuando este ingresa al cuerpo humano, es necesario saber las formas farmacéuticas ya que de esta depende el mecanismo de acción de los medicamentos.
+          </h4>
+        </div>
+      </div>
+      <div class="row subContenido-3">
+        <div class="col-xs-12 col-md-5 col-lg-4 cajon-imagen">
+          <img class="img-responsive imagenInfo" src="img/M2-concepto-farmacologia/infografia-3.png" alt="infografia 3">
+        </div>
+        <div class="col-xs-12 col-md-7 col-lg-7 cajon-texto-1">
+          <h4 class="texto-contenido-1">
+            En este módulo conocerás las dos divisiones de la farmacología: la farmacocinética y la farmacodinamia.
+          </h4>
+        </div>
+      </div>
+    </div>
+    <div class="col-xs-12 col-md-12 col-lg-6 contenido-4">
+      <div class="row subContenido-1">
+        <div class="col-xs-12 col-md-5 col-lg-4 cajon-imagen">
+          <img class="img-responsive imagenInfo" src="img/M2-concepto-farmacologia/infografia-4.png" alt="infografia 1">
+        </div>
+        <div class="col-xs-12 col-md-7 col-lg-7 cajon-texto-1">
+          <h4 class="texto-contenido-1">
+            Cualquier sustancia que interactúa con un organismo viviente puede ser absorbida por este, distribuida por los distintos órganos, a través de los sistemas o espacios corporales, debe ser modificada por procesos químicos y finalmente debe ser expulsada
+            para evitar efectos acumulativos tóxicos.
+          </h4>
+        </div>
+      </div>
+      <div class="row subContenido-2">
+        <div class="col-xs-12 col-md-5 col-lg-4 cajon-imagen">
+          <img class="img-responsive imagenInfo" src="img/M2-concepto-farmacologia/infografia-5.png" alt="infografia 2">
+        </div>
+        <div class="col-xs-12 col-md-7 col-lg-7 cajon-texto-1">
+          <h4 class="texto-contenido-1">
+            La farmacología estudia todos esos procesos, desde que el medicamento ingresa hasta que es eliminado. Entre los procesos están: cómo se absorben, se distribuyen, se metabolizan y se excretan.
+          </h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container-fluid intro">
+  <div class="row pie-pagina-1">
+    <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 boton-siguiente-1" id="botonSiguiente1">
+      <div class="row seccion-1">
+        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+          <h4 class="text-center texto-contenido-1">
+            Sigue aprendiendo
+          </h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="text/javascript">
+/*Funcion para avanzar a la siguiente leccion*/
+
+/*CON ESTA VARIABLE SE ENVIA EL NOMBRE DEL ARCHIVO DE LA SIGUIENTE LECCION*/
+var siguienteLeccion = 'm2l2';
+$('#botonSiguiente1').click(function() {
+  if ($(window).width() >= 768) {
+    /*CARGA INMEDIATAMENTE LA LECCION QUE SIGUE*/
+    cargarLeccion(siguienteLeccion);
+  } else {
+    /*SI LA MEDIDA ES MENOR CARGA LA ANIMACION DEL BOTON Y PASA A LA LECCION*/
+    setTimeout(function() {
+      cargarLeccion(siguienteLeccion);
+    }, 800);
+  }
+});
+</script>

@@ -1,0 +1,129 @@
+<div class="container-fluid m4l2">
+  <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 bgmorado">
+    <h2>Comunicación asertiva</h2>
+  </div>
+  <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 comuni">
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cpadding">
+      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <div class="embed-responsive embed-responsive-16by9">
+          <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/SyEX9s-LYsM?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajas">
+      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 text-center caja1 cactive" id="caj1">
+        <img src="img/m4-lecc2/001.jpg" alt="" class="img-responsive">
+        <br>
+        <h2>La conducta asertiva</h2>
+      </div>
+      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 text-center caja1" id="caj2">
+        <img src="img/m4-lecc2/002.jpg" alt="" class="img-responsive">
+        <br>
+        <h2>La conducta pasiva</h2>
+      </div>
+      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 text-center caja1" id="caj3">
+        <img src="img/m4-lecc2/003.jpg" alt="" class="img-responsive">
+        <br>
+        <h2>La proactividad</h2>
+      </div>
+    </div>
+  </div>
+  <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 bgrosa">
+    <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 col-md-offset-2 col-lg-offset-2 liLateral" id="c1">
+      <h2>La conducta asertiva</h2>
+      <p>
+        Implica la expresión directa de los propios sentimientos, necesidades, derechos legítimos u opiniones sin amenazar o castigar a los demás y sin violar sus derechos. Más que saber decir no, se debe mantener el equilibrio entre lo pasivo y lo agresivo.
+      </p>
+      <p>
+        La asertividad implica respeto a nuestras opiniones y respeto hacia los derechos y necesidades de la otra persona. Desde el punto de vista de la comunicación, la asertividad se aplica cuando entendemos la posición del otro, su punto de vista y respetamos las diferencias.
+      </p>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 col-md-offset-2 col-lg-offset-2 liLateral" id="c2">
+      <h2>La conducta pasiva</h2>
+      <p>
+        Implica la violación de nuestros derechos al no ser capaz de expresar nuestras propias ideas de forma honesta, por tanto, permitimos a los demás que violen nuestras ideas. El mensaje que comunicamos cuando nuestra conducta es pasiva, equivale a decir: “mis pensamientos e ideas no son importantes, los tuyos son los únicos que importan”.
+      </p>
+      <p>
+        Las personas pasivas generalmente aceptan todo lo que hacen los demás, no son capaces de expresar sus pensamientos, opiniones o sugerencias por temor a que sean muy débiles y no sean tomados en cuenta, pero tarde que temprano del proceso comunicativo, una conducta pasiva se demuestra con una falta de proactividad.
+      </p>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 col-md-offset-2 col-lg-offset-2 liLateral" id="c3">
+      <h2>La proactividad</h2>
+      <p>
+        La proactividad no se asemeja con el activismo o la hiperactividad.
+      </p>
+      <p>
+        Ser proactivo en nuestras comunicaciones no es responder de inmediato, acelerado de una forma caótica o desorganizada dejándonos llevar por los impulsos del momento. Ser proactivo implica anticiparme al hecho o ideas, sin generar desórdenes o sin mostrarnos impacientes. En visita médica existen pautas para tener comunicaciones proactivas, porque el tiempo en el cual nos vamos a comunicar es muy limitado. A continuación, conoce cada una de ellas:
+      </p>
+      <p>
+        · Debemos comunicarnos con los demás antes que ellos lo hagan con nosotros, de esta forma mostramos interés por resolver las situaciones que se nos presentan.
+      </p>
+      <p>
+        · Lograr que el mayor número de personas se mantengan con un contacto directo con nosotros, de tal manera que tengan la sensación que mantenemos una comunicación fluida con ellos.
+      </p>
+      <p>
+        · No mostrar que nuestras comunicaciones responden a pautas formales, siendo meros trámites en la relación que mantenemos con los demás, es decir mostrar interés por el mensaje trasmitido.
+      </p>
+      <p>
+        · Comprender que nuestras comunicaciones no atienden a acciones rutinarias, repetitivas y mecanizadas. No es convincente que una venta o una promoción de productos y servicios de la industria farmacéutica sea solamente algo memorizado.
+      </p>
+    </div>
+  </div>
+</div>
+<script>
+$("#c2,#c3").hide();
+$('.caja1').click(function() {
+  var ca = $(this).attr('id');
+  switch (ca) {
+    case 'caj1':
+      $("#c1").show();
+      $("#c2,#c3").hide();
+      $("#caj1").addClass('cactive');
+      $("#caj2,#caj3").removeClass('cactive');
+      break;
+    case 'caj2':
+      $("#c2").show();
+      $("#c1,#c3").hide();
+      $("#caj2").addClass('cactive');
+      $("#caj1,#caj3").removeClass('cactive');
+      break;
+    case 'caj3':
+      $("#c3").show();
+      $("#c1,#c2").hide();
+      $("#caj3").addClass('cactive');
+      $("#caj1,#caj2").removeClass('cactive');
+      break;
+  }
+});
+</script>
+<div class="container-fluid intro">
+  <div class="row pie-pagina-1">
+    <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 boton-siguiente-1" id="botonSiguiente1">
+      <div class="row seccion-1">
+        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+          <h4 class="text-center texto-contenido-1">
+              Sigue aprendiendo
+            </h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="text/javascript">
+/*Funcion para avanzar a la siguiente leccion*/
+
+/*CON ESTA VARIABLE SE ENVIA EL NOMBRE DEL ARCHIVO DE LA SIGUIENTE LECCION*/
+var siguienteLeccion = 'm4l3';
+$('#botonSiguiente1').click(function() {
+  if ($(window).width() >= 768) {
+    /*CARGA INMEDIATAMENTE LA LECCION QUE SIGUE*/
+    cargarLeccion(siguienteLeccion);
+  } else {
+    /*SI LA MEDIDA ES MENOR CARGA LA ANIMACION DEL BOTON Y PASA A LA LECCION*/
+    setTimeout(function() {
+      cargarLeccion(siguienteLeccion);
+    }, 800);
+  }
+});
+</script>
+</div>
